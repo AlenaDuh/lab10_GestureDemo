@@ -5,5 +5,7 @@ import androidx.compose.ui.Modifier
 
 @Composable
 fun MainScreen(modifier: Modifier = Modifier) {
-    TapPressDemo(modifier)
+    //ClickDemo(modifier)
+    //TapPressDemo(modifier)
+    DragDemo(modifier)
 }
