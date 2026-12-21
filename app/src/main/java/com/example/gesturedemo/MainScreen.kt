@@ -7,5 +7,6 @@ import androidx.compose.ui.Modifier
 fun MainScreen(modifier: Modifier = Modifier) {
     //ClickDemo(modifier)
     //TapPressDemo(modifier)
-    DragDemo(modifier)
+    //DragDemo(modifier)
+    PointerInputDrag(modifier)
 }
