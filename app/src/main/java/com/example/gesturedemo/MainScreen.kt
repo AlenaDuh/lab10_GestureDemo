@@ -8,5 +8,6 @@ fun MainScreen(modifier: Modifier = Modifier) {
     //ClickDemo(modifier)
     //TapPressDemo(modifier)
     //DragDemo(modifier)
-    PointerInputDrag(modifier)
+    //PointerInputDrag(modifier)
+    ScrollableModifier(modifier)
 }
