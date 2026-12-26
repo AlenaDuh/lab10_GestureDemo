@@ -13,6 +13,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.unit.dp
@@ -28,11 +29,18 @@ fun MultiTouchDemo(modifier: Modifier = Modifier) {
         mutableStateOf(0f)
     }
 
+    var offset by remember {
+        mutableStateOf(Offset.Zero)
+    }
+
     val state = rememberTransformableState {
             scaleChange, offsetChange, rotationChange ->
 
         scale *= scaleChange
+
         angle += rotationChange
+
+        offset += offsetChange
     }
 
     Box(
@@ -44,7 +52,9 @@ fun MultiTouchDemo(modifier: Modifier = Modifier) {
                 .graphicsLayer(
                     scaleX = scale,
                     scaleY = scale,
-                    rotationZ = angle
+                    rotationZ = angle,
+                    translationX = offset.x,
+                    translationY = offset.y
                 )
                 .transformable(state = state)
                 .background(Color.Blue)
