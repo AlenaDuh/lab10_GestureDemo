@@ -10,5 +10,6 @@ fun MainScreen(modifier: Modifier = Modifier) {
     //DragDemo(modifier)
     //PointerInputDrag(modifier)
     //ScrollableModifier(modifier)
-    ScrollModifiers(modifier)
+    //ScrollModifiers(modifier)
+    MultiTouchDemo(modifier)
 }
